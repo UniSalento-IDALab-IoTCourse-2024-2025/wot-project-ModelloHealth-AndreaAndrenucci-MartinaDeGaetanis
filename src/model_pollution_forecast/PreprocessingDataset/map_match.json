@@ -1,0 +1,372 @@
+[
+  {
+    "id_station": "64",
+    "station_coords": [40.828848, 16.561015],
+    "meteo_coords": [40.95, 16.45]
+  },
+  {
+    "id_station": "17",
+    "station_coords": [41.113542, 16.888064],
+    "meteo_coords": [41.2, 16.95]
+  },
+  {
+    "id_station": "81",
+    "station_coords": [41.076666, 16.866944],
+    "meteo_coords": [41.2, 16.95]
+  },
+  {
+    "id_station": "54",
+    "station_coords": [41.122269, 16.872552],
+    "meteo_coords": [41.2, 16.95]
+  },
+  {
+    "id_station": "90",
+    "station_coords": [41.134722, 16.845277],
+    "meteo_coords": [41.2, 16.95]
+  },
+  {
+    "id_station": "55",
+    "station_coords": [41.099593, 16.858905],
+    "meteo_coords": [41.2, 16.95]
+  },
+  {
+    "id_station": "106",
+    "station_coords": [41.079166, 16.745277],
+    "meteo_coords": [41.2, 16.7]
+  },
+  {
+    "id_station": "65",
+    "station_coords": [40.953154, 16.920731],
+    "meteo_coords": [40.95, 16.95]
+  },
+  {
+    "id_station": "97",
+    "station_coords": [41.107777, 16.766111],
+    "meteo_coords": [41.2, 16.7]
+  },
+  {
+    "id_station": "98",
+    "station_coords": [41.087222, 16.781672],
+    "meteo_coords": [41.2, 16.7]
+  },
+  {
+    "id_station": "99",
+    "station_coords": [41.114444, 16.787777],
+    "meteo_coords": [41.2, 16.7]
+  },
+  {
+    "id_station": "14",
+    "station_coords": [41.201101, 16.605253],
+    "meteo_coords": [41.2, 16.7]
+  },
+  {
+    "id_station": "66",
+    "station_coords": [40.951167, 17.290285],
+    "meteo_coords": [40.95, 17.2]
+  },
+  {
+    "id_station": "92",
+    "station_coords": [40.961578, 17.284267],
+    "meteo_coords": [40.95, 17.2]
+  },
+  {
+    "id_station": "107",
+    "station_coords": [41.061388, 16.70083],
+    "meteo_coords": [40.95, 16.7]
+  },
+  {
+    "id_station": "63",
+    "station_coords": [41.233278, 16.303939],
+    "meteo_coords": [41.2, 16.2]
+  },
+  {
+    "id_station": "71",
+    "station_coords": [41.316666, 16.286111],
+    "meteo_coords": [41.2, 16.2]
+  },
+  {
+    "id_station": "109",
+    "station_coords": [41.318333, 16.293055],
+    "meteo_coords": [41.2, 16.2]
+  },
+  {
+    "id_station": "78",
+    "station_coords": [40.630917, 17.921778],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "35",
+    "station_coords": [40.650083, 17.942569],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "77",
+    "station_coords": [40.631361, 17.954778],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "36",
+    "station_coords": [40.624738, 17.975041],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "67",
+    "station_coords": [40.647432, 17.961687],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "33",
+    "station_coords": [40.638748, 17.938152],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "24",
+    "station_coords": [40.634166, 17.947777],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "114",
+    "station_coords": [40.628028, 17.990417],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "115",
+    "station_coords": [40.638889, 17.9885],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "116",
+    "station_coords": [40.638139, 17.998139],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "117",
+    "station_coords": [40.634444, 18.002444],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "118",
+    "station_coords": [40.64545, 17.989981],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "119",
+    "station_coords": [40.623753, 18.001614],
+    "meteo_coords": [40.7, 17.95]
+  },
+  {
+    "id_station": "96",
+    "station_coords": [40.649166, 17.5125],
+    "meteo_coords": [40.7, 17.45]
+  },
+  {
+    "id_station": "108",
+    "station_coords": [40.742777, 17.415833],
+    "meteo_coords": [40.7, 17.45]
+  },
+  {
+    "id_station": "72",
+    "station_coords": [40.529163, 17.588331],
+    "meteo_coords": [40.45, 17.7]
+  },
+  {
+    "id_station": "23",
+    "station_coords": [40.565995, 17.807998],
+    "meteo_coords": [40.45, 17.7]
+  },
+  {
+    "id_station": "25",
+    "station_coords": [40.422993, 17.845999],
+    "meteo_coords": [40.45, 17.95]
+  },
+  {
+    "id_station": "26",
+    "station_coords": [40.485998, 18.005994],
+    "meteo_coords": [40.45, 17.95]
+  },
+  {
+    "id_station": "27",
+    "station_coords": [40.487999, 18.053991],
+    "meteo_coords": [40.45, 17.95]
+  },
+  {
+    "id_station": "93",
+    "station_coords": [40.489447, 18.047226],
+    "meteo_coords": [40.45, 17.95]
+  },
+  {
+    "id_station": "94",
+    "station_coords": [40.517502, 18.07888],
+    "meteo_coords": [40.45, 18.2]
+  },
+  {
+    "id_station": "111",
+    "station_coords": [41.173055, 15.523055],
+    "meteo_coords": [41.2, 15.45]
+  },
+  {
+    "id_station": "110",
+    "station_coords": [41.133055, 15.519444],
+    "meteo_coords": [41.2, 15.45]
+  },
+  {
+    "id_station": "76",
+    "station_coords": [41.455555, 15.548611],
+    "meteo_coords": [41.45, 15.45]
+  },
+  {
+    "id_station": "10",
+    "station_coords": [41.629333, 15.909638],
+    "meteo_coords": [41.7, 15.95]
+  },
+  {
+    "id_station": "8",
+    "station_coords": [41.666109, 15.945254],
+    "meteo_coords": [41.7, 15.95]
+  },
+  {
+    "id_station": "112",
+    "station_coords": [41.696944, 15.379722],
+    "meteo_coords": [41.7, 15.45]
+  },
+  {
+    "id_station": "85",
+    "station_coords": [41.546666, 15.440833],
+    "meteo_coords": [41.45, 15.45]
+  },
+  {
+    "id_station": "31",
+    "station_coords": [40.34627, 18.095074],
+    "meteo_coords": [40.45, 18.2]
+  },
+  {
+    "id_station": "51",
+    "station_coords": [40.397507, 18.026509],
+    "meteo_coords": [40.45, 17.95]
+  },
+  {
+    "id_station": "50",
+    "station_coords": [40.166947, 18.174725],
+    "meteo_coords": [40.2, 18.2]
+  },
+  {
+    "id_station": "113",
+    "station_coords": [40.163964, 18.192856],
+    "meteo_coords": [40.2, 18.2]
+  },
+  {
+    "id_station": "28",
+    "station_coords": [40.418525, 17.964477],
+    "meteo_coords": [40.45, 17.95]
+  },
+  {
+    "id_station": "29",
+    "station_coords": [40.459696, 18.116386],
+    "meteo_coords": [40.45, 18.2]
+  },
+  {
+    "id_station": "47",
+    "station_coords": [40.364457, 18.174327],
+    "meteo_coords": [40.45, 18.2]
+  },
+  {
+    "id_station": "62",
+    "station_coords": [40.351945, 18.176667],
+    "meteo_coords": [40.45, 18.2]
+  },
+  {
+    "id_station": "49",
+    "station_coords": [40.123636, 18.294098],
+    "meteo_coords": [40.2, 18.2]
+  },
+  {
+    "id_station": "95",
+    "station_coords": [40.41194, 18.120835],
+    "meteo_coords": [40.45, 18.2]
+  },
+  {
+    "id_station": "41",
+    "station_coords": [40.537776, 17.423879],
+    "meteo_coords": [40.45, 17.45]
+  },
+  {
+    "id_station": "42",
+    "station_coords": [40.700826, 17.331939],
+    "meteo_coords": [40.7, 17.45]
+  },
+  {
+    "id_station": "75",
+    "station_coords": [40.593761, 17.11669],
+    "meteo_coords": [40.7, 17.2]
+  },
+  {
+    "id_station": "18",
+    "station_coords": [40.562499, 17.203325],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "40",
+    "station_coords": [40.526111, 17.173611],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "22",
+    "station_coords": [40.460553, 17.263602],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "19",
+    "station_coords": [40.494441, 17.233048],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "37",
+    "station_coords": [40.520934, 17.253416],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "20",
+    "station_coords": [40.488608, 17.225823],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "21",
+    "station_coords": [40.423328, 17.225272],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "38",
+    "station_coords": [40.411943, 17.283879],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "100",
+    "station_coords": [40.50205, 17.21763],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "103",
+    "station_coords": [40.50198, 17.20055],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "104",
+    "station_coords": [40.49673, 17.22218],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "105",
+    "station_coords": [40.5189, 17.18656],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "102",
+    "station_coords": [40.51857, 17.2169],
+    "meteo_coords": [40.45, 17.2]
+  },
+  {
+    "id_station": "101",
+    "station_coords": [40.49451, 17.22583],
+    "meteo_coords": [40.45, 17.2]
+  }
+]
